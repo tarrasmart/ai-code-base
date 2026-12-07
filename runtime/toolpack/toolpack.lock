@@ -1,0 +1,34 @@
+# The tool module's payload as this app version expects it.
+# The staging task of :runtime:toolpack fails when a staged lib*.so differs from its line here, and :runtime:workspace
+# builds these lines into the APK, so the runtime checks the module's files against the APK before it unpacks or runs
+# anything. SHA-256 in lowercase hex, as payload.json and the module's pins write it. Keys: <arch>.<lib>.size and
+# <arch>.<lib>.sha256 (arch arm64 for arm64-v8a, amd64 for x86_64); <arch>.<entry>.bytes is the space an entry
+# takes once installed (Node.js: the unpacked archive; Python and Build tools: the Debian Installed-Size of what the
+# entry adds to the base, plus uv for Python; debset: the unpacked package set), for the size shown.
+node.version=22.23.5
+uv.version=0.13.9
+debset.snapshot=20261110T000000Z
+arm64.libnodejs.so.size=56713682
+arm64.libnodejs.so.sha256=8bd3dc69eee8f3f226315a80d7d1d4faccf217a4c8fae500168ac2e38f3bdba3
+arm64.libuv.so.size=32432520
+arm64.libuv.so.sha256=6109e47a75f2380d1cc90b00a6ee82b7b5792ddf66588625ec168545ae17512e
+arm64.libuvx.so.size=297672
+arm64.libuvx.so.sha256=245375dd57d266a7f0f39b3de55026fec81ce267f916541819d668171a75a0a3
+arm64.libdebset.so.size=73026909
+arm64.libdebset.so.sha256=eba7bf819576cb06d501edccebdf8af69ec47d709dfafc70d63c3feec53e2f8c
+arm64.node.bytes=193852102
+arm64.python.bytes=60000336
+arm64.buildtools.bytes=266525696
+arm64.debset.bytes=73043699
+amd64.libnodejs.so.size=56856114
+amd64.libnodejs.so.sha256=c54118104acc524633b5abe106bbf44a53126ec8b4e5fa105cb92b5d7de8a1a1
+amd64.libuv.so.size=38409000
+amd64.libuv.so.sha256=b73acdf73b96c3ac9e56d2fa933427b3ee6a901e3cce6ba1e3ecb3f91ca0d86a
+amd64.libuvx.so.size=331344
+amd64.libuvx.so.sha256=d5fbc16089c2c31c076b2d61b4f1f455cdebcdef16f5306d4852ef2ce6e117bc
+amd64.libdebset.so.size=82573295
+amd64.libdebset.so.sha256=aab21b0177ef0c25ac7a05b014795ff1a5e334078b8f3e1cfa2fbc3aef60d56e
+amd64.node.bytes=196465882
+amd64.python.bytes=64501112
+amd64.buildtools.bytes=281775104
+amd64.debset.bytes=82587595

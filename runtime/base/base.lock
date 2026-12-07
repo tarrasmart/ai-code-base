@@ -1,0 +1,17 @@
+# Workspace base pinned by this app version. Hashes are SHA-256 in
+# base64url without padding. Written by the release signing tool from the signed release assets; never edit by hand.
+base.version=13.20261110.1
+base.snapshot=20261110T000000Z
+base.tag=base-v13.20261110.1
+arm64.archive.name=base-13.20261110.1-arm64.tar.gz
+arm64.archive.size=94855770
+arm64.archive.sha256=Zhytv0uvgEDF9q1nOUtKN3TrLQm2FuHwFq45_609Xh4
+arm64.manifest.sha256=gMt0uXa_rZN3d9RgHNqYlmW3kbLMNfQ-pHrcTOwgs6U
+arm64.manifest.kid=code-2026-11-c
+arm64.extracted.size=302259063
+amd64.archive.name=base-13.20261110.1-amd64.tar.gz
+amd64.archive.size=95231471
+amd64.archive.sha256=nihTL4FqjMzEDzN3i_kPcul96WMgrxB3hKakTwDyY0Y
+amd64.manifest.sha256=5pbHaUxV6sRi2rLJzEPJ1gmP-BhCdmzN4nyQJJ__RSg
+amd64.manifest.kid=code-2026-11-c
+amd64.extracted.size=275586860

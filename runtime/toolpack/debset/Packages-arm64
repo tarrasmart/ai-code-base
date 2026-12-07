@@ -1,0 +1,1241 @@
+Package: binutils-aarch64-linux-gnu
+Source: binutils
+Version: 2.44-3
+Installed-Size: 9228
+Maintainer: Matthias Klose <doko@debian.org>
+Architecture: arm64
+Replaces: binutils (<< 2.29-6), binutils-dev (<< 2.38.50.20220609-2)
+Depends: binutils-common (= 2.44-3), libbinutils (= 2.44-3), libc6 (>= 2.38), libctf-nobfd0 (>= 2.36), libctf0 (>= 2.36), libjansson4 (>= 2.14), libsframe1 (>= 2.41), libzstd1 (>= 1.5.5), zlib1g (>= 1:1.1.4)
+Suggests: binutils-doc (= 2.44-3)
+Breaks: binutils (<< 2.29-6), binutils-dev (<< 2.38.50.20220609-2)
+Description: GNU binary utilities, for aarch64-linux-gnu target
+Description-md5: b1fa078aa1b7251d4f6c406e117f03f9
+Multi-Arch: allowed
+Homepage: https://www.gnu.org/software/binutils/
+Section: devel
+Priority: optional
+Filename: pool/main/b/binutils/binutils-aarch64-linux-gnu_2.44-3_arm64.deb
+Size: 820124
+MD5sum: d47fc7f34fc8c28f35f37cc0ae0148e8
+SHA256: 79cbf1459118bce3535133ffbf1fd2adbd57af65271f95c829af5cfa7f474168
+
+Package: binutils-common
+Source: binutils
+Version: 2.44-3
+Installed-Size: 16098
+Maintainer: Matthias Klose <doko@debian.org>
+Architecture: arm64
+Replaces: binutils (<< 2.38.50.20220527-2), binutils-multiarch (<< 2.38.50.20220527-2)
+Breaks: binutils (<< 2.38.50.20220527-2), binutils-multiarch (<< 2.38.50.20220527-2)
+Description: Common files for the GNU assembler, linker and binary utilities
+Description-md5: 4ccec6ceb2c180320ed503f61b81ec4b
+Multi-Arch: same
+Homepage: https://www.gnu.org/software/binutils/
+Section: devel
+Priority: optional
+Filename: pool/main/b/binutils/binutils-common_2.44-3_arm64.deb
+Size: 2508772
+MD5sum: e3de4465786b11d755b580dca2ba2890
+SHA256: f2d6b7d0b5521c4c90fc105e32819cd5268c1aa69104173b3fb856595f898249
+
+Package: binutils
+Version: 2.44-3
+Installed-Size: 1237
+Maintainer: Matthias Klose <doko@debian.org>
+Architecture: arm64
+Replaces: binutils-aarch64-linux-gnu (<< 2.43.90), binutils-common (<< 2.43.90), binutils-i686-linux-gnu (<< 2.43.90), binutils-riscv64-linux-gnu (<< 2.43.90), binutils-x86-64-linux-gnu (<< 2.43.90)
+Provides: elf-binutils
+Depends: libbinutils (= 2.44-3), libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libgprofng0 (>= 2.44), libstdc++6 (>= 13.1), binutils-common (= 2.44-3), binutils-aarch64-linux-gnu (= 2.44-3)
+Suggests: binutils-doc (>= 2.44-3), gprofng-gui, binutils-gold
+Conflicts: binutils-multiarch (<< 2.27-8), modutils (<< 2.4.19-1)
+Breaks: binutils-aarch64-linux-gnu (<< 2.43.90), binutils-i686-linux-gnu (<< 2.43.90), binutils-riscv64-linux-gnu (<< 2.43.90), binutils-x86-64-linux-gnu (<< 2.43.90)
+Description: GNU assembler, linker and binary utilities
+Description-md5: fde49b4cfeaad346a6e094f973da28d7
+Homepage: https://www.gnu.org/software/binutils/
+Build-Essential: yes
+Tag: devel::machinecode, implemented-in::c, interface::commandline,
+ role::program, scope::utility, suite::gnu
+Section: devel
+Priority: optional
+Filename: pool/main/b/binutils/binutils_2.44-3_arm64.deb
+Size: 261580
+MD5sum: b6cb14fee23dd36579a400e126c8605b
+SHA256: 7228716cad15e78d1571f1cd4ec7141f64608790d0fbcba23a07f2eda6298272
+
+Package: build-essential
+Version: 12.12
+Installed-Size: 17
+Maintainer: Matthias Klose <doko@debian.org>
+Architecture: arm64
+Depends: libc6-dev | libc-dev, gcc (>= 4:14.2), g++ (>= 4:14.2), make, dpkg-dev (>= 1.22.11)
+Description: Informational list of build-essential packages
+Description-md5: 90ef0ef86cafda0bd16f746eb621d9da
+Build-Essential: yes
+Tag: devel::packaging, interface::commandline, role::data, role::program,
+ scope::utility, suite::debian
+Section: devel
+Priority: optional
+Filename: pool/main/b/build-essential/build-essential_12.12_arm64.deb
+Size: 4624
+MD5sum: f05c25ec88e6299cf2aca6ff1e1fb6f1
+SHA256: 3278c93c699f9c12b6f7fe8e03393aa50d1c6b1c4b35da8f15b1c7bae67dc961
+
+Package: bzip2
+Version: 1.0.8-6
+Installed-Size: 193
+Maintainer: Anibal Monsalve Salazar <anibal@debian.org>
+Architecture: arm64
+Replaces: libbz2 (<< 0.9.5d-3)
+Depends: libbz2-1.0 (= 1.0.8-6), libc6 (>= 2.34)
+Suggests: bzip2-doc
+Description: high-quality block-sorting file compressor - utilities
+Description-md5: 1e71313ce794d3de1e3bc63ac58885b5
+Multi-Arch: foreign
+Homepage: https://sourceware.org/bzip2/
+Tag: implemented-in::c, interface::commandline, role::program,
+ scope::utility, use::compressing, works-with-format::TODO,
+ works-with::archive, works-with::file
+Section: utils
+Priority: standard
+Filename: pool/main/b/bzip2/bzip2_1.0.8-6_arm64.deb
+Size: 39492
+MD5sum: 55c90a75e68c3451ad91761f6a3350ca
+SHA256: 9fa8514c3fb3f363e7fa8bc85f699aaf15e747afaf220c57b978e9b74fd568bc
+
+Package: cpp-14-aarch64-linux-gnu
+Source: gcc-14
+Version: 14.2.0-19
+Installed-Size: 30958
+Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+Architecture: arm64
+Depends: gcc-14-base (= 14.2.0-19), libc6 (>= 2.38), libgmp10 (>= 2:6.3.0+dfsg), libisl23 (>= 0.15), libmpc3 (>= 1.1.0), libmpfr6 (>= 3.1.3), libzstd1 (>= 1.5.5), zlib1g (>= 1:1.1.4)
+Suggests: gcc-14-locales (>= 14), cpp-14-doc (>= 14)
+Breaks: hardening-wrapper (<< 2.8+nmu3), libmagics++-dev (<< 2.28.0-4)
+Description: GNU C preprocessor for aarch64-linux-gnu
+Description-md5: 60cdf4bb445be15901cb015feeb990b7
+Multi-Arch: foreign
+Homepage: http://gcc.gnu.org/
+Section: interpreters
+Priority: optional
+Filename: pool/main/g/gcc-14/cpp-14-aarch64-linux-gnu_14.2.0-19_arm64.deb
+Size: 9168888
+MD5sum: 0e0940c80c4579647693022c828029b1
+SHA256: 8e588ac3efe06f7784b08feac584c70e6965b74c045bae7e4e80bb42938f7dbe
+
+Package: cpp-14
+Source: gcc-14
+Version: 14.2.0-19
+Installed-Size: 11
+Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+Architecture: arm64
+Depends: gcc-14-base (= 14.2.0-19), cpp-14-aarch64-linux-gnu (= 14.2.0-19)
+Suggests: gcc-14-locales (>= 14)
+Breaks: hardening-wrapper (<< 2.8+nmu3), libmagics++-dev (<< 2.28.0-4)
+Description: GNU C preprocessor
+Description-md5: 93a75b5e1f4b43c36eba0239b6fab6a3
+Homepage: http://gcc.gnu.org/
+Section: interpreters
+Priority: optional
+Filename: pool/main/g/gcc-14/cpp-14_14.2.0-19_arm64.deb
+Size: 1276
+MD5sum: f3279de7159677f03d14951df2abac7b
+SHA256: 0b440241f7c3e2e87f2d0f1dd36792c4e2705d38a699ed331818799f21ef9437
+
+Package: cpp-aarch64-linux-gnu
+Source: gcc-defaults (1.220)
+Version: 4:14.2.0-1
+Installed-Size: 17
+Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+Architecture: arm64
+Replaces: cpp (<< 4:13.2.0-3)
+Depends: cpp-14-aarch64-linux-gnu (>= 14.2.0-6~)
+Suggests: cpp-doc
+Breaks: cpp (<< 4:13.2.0-3)
+Description: GNU C preprocessor (cpp) for the arm64 architecture
+Description-md5: 847bfa1f1fa8ea6c301d29042617b520
+Multi-Arch: foreign
+Section: devel
+Priority: optional
+Filename: pool/main/g/gcc-defaults/cpp-aarch64-linux-gnu_14.2.0-1_arm64.deb
+Size: 4832
+MD5sum: 5f8d14cf8a31889547a609ec658ee46c
+SHA256: bd9c9f4536a0aea285c4735d2dfedff624f8457b8f1bb3d15ab924e029cd7aff
+
+Package: cpp
+Source: gcc-defaults (1.220)
+Version: 4:14.2.0-1
+Installed-Size: 18
+Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+Architecture: arm64
+Depends: cpp-14 (>= 14.2.0-6~), cpp-aarch64-linux-gnu (= 4:14.2.0-1)
+Suggests: cpp-doc
+Conflicts: cpp-doc (<< 1:2.95.3), gcc (<< 4:13.2.0-3)
+Description: GNU C preprocessor (cpp)
+Description-md5: aa450f6a454bdd6b0d8d9862a9240255
+Multi-Arch: allowed
+Build-Essential: yes
+Tag: devel::lang:c, devel::library, implemented-in::c,
+ interface::commandline, role::devel-lib, role::dummy,
+ role::metapackage, role::program, scope::utility, suite::gnu,
+ works-with::software:source
+Section: interpreters
+Priority: optional
+Filename: pool/main/g/gcc-defaults/cpp_14.2.0-1_arm64.deb
+Size: 1568
+MD5sum: 3f9f3a3d1114484ac112460fb38f5a5a
+SHA256: 88b702b0fa5942a4ee52c27f1ccf6316b831357e86693b709d216ba43348172e
+
+Package: dpkg-dev
+Source: dpkg
+Version: 1.22.22
+Installed-Size: 1725
+Maintainer: Dpkg Developers <debian-dpkg@lists.debian.org>
+Architecture: all
+Provides: dpkg-build-api (= 0), dpkg-build-api (= 1)
+Depends: perl:any, libdpkg-perl (= 1.22.22), tar (>= 1.28-1), bzip2, xz-utils (>= 5.4.0), patch (>= 2.7), make, binutils
+Recommends: build-essential, gcc | c-compiler, fakeroot, sq | sqop | rsop | gosop | pgpainless-cli | gpg-sq | gnupg, sqv | sqopv | rsopv | sopv | gosop | pgpainless-cli | gpgv-sq | gpgv, libalgorithm-merge-perl
+Suggests: debian-keyring, debian-tag2upload-keyring
+Breaks: debhelper (<< 10.10.1~), gosop (<< 1.1.0~), libsop-java-java (<< 4.0.7~), pgpainless-cli (<< 1.3.13~), rsop (<< 0.4.0~), sq (<< 0.40.0~), sqop (<< 0.27.2~), sqv (<< 1.3.0~)
+Description: Debian package development tools
+Description-md5: 2eaf4b4a1cef9584869950f3a52106fc
+Multi-Arch: foreign
+Homepage: https://wiki.debian.org/Teams/Dpkg
+Build-Essential: yes
+Tag: admin::package-management, devel::debian, devel::packaging,
+ implemented-in::perl, interface::commandline, role::program,
+ scope::utility, suite::debian, works-with::archive,
+ works-with::software:package, works-with::software:source
+Section: utils
+Priority: optional
+Filename: pool/main/d/dpkg/dpkg-dev_1.22.22_all.deb
+Size: 1337268
+MD5sum: 0195cfec3dcf105991bb58063ef77478
+SHA256: 6d4020421740a70e1fb9c41b07f8bb8306d93aef6fea1a8ce11a1f839921f414
+
+Package: g++-14-aarch64-linux-gnu
+Source: gcc-14
+Version: 14.2.0-19
+Installed-Size: 33334
+Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+Architecture: arm64
+Provides: c++-compiler-aarch64-linux-gnu
+Depends: gcc-14-base (= 14.2.0-19), gcc-14-aarch64-linux-gnu (= 14.2.0-19), libstdc++-14-dev (= 14.2.0-19), libc6 (>= 2.38), libgmp10 (>= 2:6.3.0+dfsg), libisl23 (>= 0.15), libmpc3 (>= 1.1.0), libmpfr6 (>= 3.1.3), libzstd1 (>= 1.5.5), zlib1g (>= 1:1.2.2)
+Suggests: gcc-14-doc (>= 14)
+Description: GNU C++ compiler for aarch64-linux-gnu architecture
+Description-md5: b996f012975000f1ea76fd985d3446d1
+Multi-Arch: foreign
+Homepage: http://gcc.gnu.org/
+Section: devel
+Priority: optional
+Filename: pool/main/g/gcc-14/g++-14-aarch64-linux-gnu_14.2.0-19_arm64.deb
+Size: 10059100
+MD5sum: 926664adf4ba539cd36644d4be402a0f
+SHA256: 411dac8f1c1d0293e58deddeb170c641ad82c56d51a95f056ee12ba02c24288b
+
+Package: g++-14
+Source: gcc-14
+Version: 14.2.0-19
+Installed-Size: 35
+Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+Architecture: arm64
+Provides: c++-compiler, c++abi2-dev
+Depends: g++-14-aarch64-linux-gnu (= 14.2.0-19), gcc-14-base (= 14.2.0-19), gcc-14 (= 14.2.0-19)
+Suggests: gcc-14-doc (>= 14)
+Description: GNU C++ compiler
+Description-md5: 0a3fad3367cb994bd16c61b0e16a8b9c
+Homepage: http://gcc.gnu.org/
+Section: devel
+Priority: optional
+Filename: pool/main/g/gcc-14/g++-14_14.2.0-19_arm64.deb
+Size: 22540
+MD5sum: 4fa0588a1435e0fd3d2f43204caa2e2a
+SHA256: f4813643994aa96c527e687c9c7d01855aa5fdd86e63cc8bd05c63ecc9373796
+
+Package: g++-aarch64-linux-gnu
+Source: gcc-defaults (1.220)
+Version: 4:14.2.0-1
+Installed-Size: 11
+Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+Architecture: arm64
+Replaces: g++ (<< 4:13.2.0-3)
+Depends: cpp-aarch64-linux-gnu (= 4:14.2.0-1), gcc-aarch64-linux-gnu (= 4:14.2.0-1), g++-14-aarch64-linux-gnu (>= 14.2.0-6~)
+Breaks: g++ (<< 4:13.2.0-3)
+Description: GNU C++ compiler for the arm64 architecture
+Description-md5: 841ad5010180ab9999db8cd40c9e8de4
+Multi-Arch: foreign
+Section: devel
+Priority: optional
+Filename: pool/main/g/gcc-defaults/g++-aarch64-linux-gnu_14.2.0-1_arm64.deb
+Size: 1200
+MD5sum: f07cd22eaba06afa74b1df8b5d073260
+SHA256: 655d9a7cb70b0342f5f1bf4f2a7b0241df15d49ab9a2567445c785b7592122f9
+
+Package: g++
+Source: gcc-defaults (1.220)
+Version: 4:14.2.0-1
+Installed-Size: 13
+Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+Architecture: arm64
+Provides: c++-compiler
+Depends: cpp (= 4:14.2.0-1), cpp-aarch64-linux-gnu (= 4:14.2.0-1), gcc (= 4:14.2.0-1), g++-14 (>= 14.2.0-6~), g++-aarch64-linux-gnu (= 4:14.2.0-1), gcc-14 (>= 14.2.0-6~)
+Description: GNU C++ compiler
+Description-md5: 4d44b18774ae5123b7c3f70d940cf655
+Build-Essential: yes
+Tag: devel::compiler, devel::lang:c, devel::lang:c++, devel::library,
+ implemented-in::c, interface::commandline, role::devel-lib,
+ role::dummy, role::metapackage, role::program, suite::gnu,
+ works-with::software:source
+Section: devel
+Priority: optional
+Filename: pool/main/g/gcc-defaults/g++_14.2.0-1_arm64.deb
+Size: 1332
+MD5sum: 004aea5ce3a9b5bb985bde7c175751d6
+SHA256: e4b8f8fae7c838c40b9db29251b152c9af03a4d4463388d69efdda66c4e97e79
+
+Package: gcc-14-aarch64-linux-gnu
+Source: gcc-14
+Version: 14.2.0-19
+Installed-Size: 61641
+Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+Architecture: arm64
+Provides: c-compiler-aarch64-linux-gnu
+Depends: cpp-14-aarch64-linux-gnu (= 14.2.0-19), gcc-14-base (= 14.2.0-19), libcc1-0 (>= 14.2.0-19), binutils-aarch64-linux-gnu (>= 2.39), libgcc-14-dev (= 14.2.0-19), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libgmp10 (>= 2:6.3.0+dfsg), libisl23 (>= 0.15), libmpc3 (>= 1.1.0), libmpfr6 (>= 3.1.3), libstdc++6 (>= 5), libzstd1 (>= 1.5.5), zlib1g (>= 1:1.1.4)
+Recommends: libc6-dev (>= 2.23-1~)
+Suggests: gcc-14-doc (>= 14), gcc-14-locales (>= 14)
+Description: GNU C compiler for the aarch64-linux-gnu architecture
+Description-md5: a174b3cd9d1ab0fcdf59f034f24cdb2b
+Multi-Arch: foreign
+Homepage: http://gcc.gnu.org/
+Section: devel
+Priority: optional
+Filename: pool/main/g/gcc-14/gcc-14-aarch64-linux-gnu_14.2.0-19_arm64.deb
+Size: 17686496
+MD5sum: 2e732ae6376e3d6fbecf1de6068e1266
+SHA256: 5ff736a332ba5d60ad463355ed25c8c39da1281acf9155cc2f8a55fc1d478be8
+
+Package: gcc-14
+Version: 14.2.0-19
+Installed-Size: 610
+Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+Architecture: arm64
+Replaces: cpp-14 (<< 7.1.1-8)
+Provides: c-compiler
+Depends: gcc-14-aarch64-linux-gnu (= 14.2.0-19), gcc-14-base (= 14.2.0-19), cpp-14 (= 14.2.0-19), binutils (>= 2.39)
+Recommends: libc6-dev (>= 2.23-1~)
+Suggests: gcc-14-doc (>= 14), gcc-14-locales (>= 14)
+Description: GNU C compiler
+Description-md5: 394374e688b1afb3af5f419895d29698
+Homepage: http://gcc.gnu.org/
+Section: devel
+Priority: optional
+Filename: pool/main/g/gcc-14/gcc-14_14.2.0-19_arm64.deb
+Size: 529264
+MD5sum: acb695abe98db3e39b1b4303d6634e9d
+SHA256: f4ba77903d7efc3c64c69a8a98c7efa8ea1ae4331521bb74abd76bcc43f1b576
+
+Package: gcc-aarch64-linux-gnu
+Source: gcc-defaults (1.220)
+Version: 4:14.2.0-1
+Installed-Size: 23
+Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+Architecture: arm64
+Replaces: gcc (<< 4:13.2.0-3)
+Depends: cpp-aarch64-linux-gnu (= 4:14.2.0-1), gcc-14-aarch64-linux-gnu (>= 14.2.0-6~)
+Recommends: libc6-dev, libc-dev
+Suggests: make, manpages-dev, autoconf, automake, libtool, flex, bison, gdb-aarch64-linux-gnu, gcc-doc
+Breaks: gcc (<< 4:13.2.0-3)
+Description: GNU C compiler for the arm64 architecture
+Description-md5: 69df476a1d2ab9184e2d806ac537e77d
+Multi-Arch: foreign
+Section: devel
+Priority: optional
+Filename: pool/main/g/gcc-defaults/gcc-aarch64-linux-gnu_14.2.0-1_arm64.deb
+Size: 1440
+MD5sum: 675a2731ee68e64f3eaf0fe7a8a33536
+SHA256: c8390408ed90cc96d4fead68e313ed5ce147f1654807c23235818d535d2d7d7e
+
+Package: gcc
+Source: gcc-defaults (1.220)
+Version: 4:14.2.0-1
+Installed-Size: 36
+Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+Architecture: arm64
+Provides: c-compiler
+Depends: cpp (= 4:14.2.0-1), cpp-aarch64-linux-gnu (= 4:14.2.0-1), gcc-14 (>= 14.2.0-6~), gcc-aarch64-linux-gnu (= 4:14.2.0-1)
+Recommends: libc6-dev | libc-dev
+Suggests: gcc-multilib, make, manpages-dev, autoconf, automake, libtool, flex, bison, gdb, gcc-doc
+Conflicts: gcc-doc (<< 1:2.95.3)
+Description: GNU C compiler
+Description-md5: c7efd71c7c651a9ac8b2adf36b137790
+Build-Essential: yes
+Tag: devel::compiler, devel::lang:c, devel::library, implemented-in::c,
+ interface::commandline, role::devel-lib, role::metapackage,
+ role::program, suite::gnu, works-with::software:source
+Section: devel
+Priority: optional
+Filename: pool/main/g/gcc-defaults/gcc_14.2.0-1_arm64.deb
+Size: 5136
+MD5sum: 3118deabc9b64d33934035d3fddfada1
+SHA256: f543b52e29a6780a78c73cf08e551e8e524d623c1092c477cfd8beb5285a86f5
+
+Package: libasan8
+Source: gcc-14
+Version: 14.2.0-19
+Installed-Size: 10515
+Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+Architecture: arm64
+Depends: gcc-14-base (= 14.2.0-19), libc6 (>= 2.34), libgcc-s1 (>= 3.3)
+Description: AddressSanitizer -- a fast memory error detector
+Description-md5: 04e20d522e263c6563c2ea719c87026f
+Multi-Arch: same
+Homepage: http://gcc.gnu.org/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/g/gcc-14/libasan8_14.2.0-19_arm64.deb
+Size: 2577836
+MD5sum: 4e8000e70b521893dd64e07945c547c7
+SHA256: 5621bd583a3390b45726a8eebe23601f7fad86a25193e5349976cbf17e2bc9ad
+
+Package: libatomic1
+Source: gcc-14
+Version: 14.2.0-19
+Installed-Size: 81
+Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+Architecture: arm64
+Depends: gcc-14-base (= 14.2.0-19), libc6 (>= 2.17)
+Description: support library providing __atomic built-in functions
+Description-md5: 16938852526fc26bdbcb46c18435ed08
+Multi-Arch: same
+Homepage: http://gcc.gnu.org/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/g/gcc-14/libatomic1_14.2.0-19_arm64.deb
+Size: 10128
+MD5sum: 2b84ca975bf55fb934d5e6c0c3d803f8
+SHA256: 7ccff90234484bf21ae5ecb79d25b6a84b2f4038f65dd139085b2e3a937cd8dc
+
+Package: libbinutils
+Source: binutils
+Version: 2.44-3
+Installed-Size: 3037
+Maintainer: Matthias Klose <doko@debian.org>
+Architecture: arm64
+Replaces: binutils (<< 2.29-6)
+Depends: libc6 (>= 2.38), libsframe1, libzstd1 (>= 1.5.5), zlib1g (>= 1:1.2.0), binutils-common (= 2.44-3)
+Breaks: binutils (<< 2.29-6)
+Description: GNU binary utilities (private shared library)
+Description-md5: 4b87c5b499514b3b039e5d7ef54f2682
+Multi-Arch: same
+Homepage: https://www.gnu.org/software/binutils/
+Section: devel
+Priority: optional
+Filename: pool/main/b/binutils/libbinutils_2.44-3_arm64.deb
+Size: 660392
+MD5sum: b65697fbca1442d3c0512938619fc51f
+SHA256: c51c0cc0272202d00fc3e6da8b96bfed2a428c239b689363abddd3bac6bd7a02
+
+Package: libc-dev-bin
+Source: glibc
+Version: 2.41-12+deb13u4
+Installed-Size: 166
+Maintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>
+Architecture: arm64
+Depends: libc6 (>> 2.41), libc6 (<< 2.42)
+Recommends: manpages, manpages-dev
+Suggests: libc-devtools (>> 2.41)
+Description: GNU C Library: Development binaries
+Description-md5: ca03135a9e423d461176f64ae28a6e5c
+Multi-Arch: foreign
+Homepage: https://www.gnu.org/software/libc/libc.html
+Tag: devel::code-generator, devel::i18n, devel::library, devel::profiler,
+ devel::rpc, devel::testing-qa, implemented-in::c,
+ interface::commandline, role::devel-lib, role::program, scope::utility,
+ suite::gnu, works-with::file, works-with::software:running
+Section: libdevel
+Priority: optional
+Filename: pool/main/g/glibc/libc-dev-bin_2.41-12+deb13u4_arm64.deb
+Size: 59092
+MD5sum: 87513596af3119ee0813311b194fd2e1
+SHA256: cd4b3bdf404a01792003f4ca400bc602252ab24e0a8c53e45d474d1818dc02e3
+
+Package: libc6-dev
+Source: glibc
+Version: 2.41-12+deb13u4
+Installed-Size: 10314
+Maintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>
+Architecture: arm64
+Replaces: libc6 (<= 2.32-1)
+Provides: libc-dev (= 2.41-12+deb13u4)
+Depends: libc6 (= 2.41-12+deb13u4), libc-dev-bin (= 2.41-12+deb13u4), linux-libc-dev, libcrypt-dev, rpcsvc-proto
+Suggests: glibc-doc, manpages-dev
+Conflicts: libc0.3-dev, libc6.1-dev
+Breaks: binutils (<< 2.38), catch (<< 1.12.2-0.1), heimdal-multidev (<= 7.7.0+dfsg-4), igblast (<= 1.19.0-1), libassimp-dev (<= 5.2.4~ds0-1), libasyncns-dev (<= 0.8-6+b2), libatm1-dev (<= 1:2.5.1-4), libaws20-dev (<= 20.2-2+b1), libboinc-app-dev (<= 7.20.2+dfsg-1), libbson-dev (<= 1.22.0-1), libc6-dev-arm64-cross (<< 2.41~), libcups2-dev (<= 2.4.2-1), libdeal.ii-dev (<= 9.4.0-1), libdkim-dev (<= 1:1.0.21-4+b2), libdolfin-dev-common (<= 2019.2.0~git20220407.d29e24d-5), libeckit-dev (<= 1.20.0-1), libfclib-dev (<= 3.1.0+dfsg-2), libfltk1.3-dev (<= 1.3.8-4+b1), libghc-resolv-dev (<= 0.1.2.0-3), libghc-resolv-prof (<= 0.1.2.0-3), libglib2.0-dev (<= 2.72.3-1), libgloox-dev (<= 1.0.24-2+b1), libhesiod-dev (<= 3.2.1-3.1+b1), libinfinity-0.7-dev (<= 0.7.2-1+b1), libinsighttoolkit4-dev (<= 4.13.3withdata-dfsg2-3+b1), libinsighttoolkit5-dev (<= 5.2.1-5+b1), libismrmrd-dev (<= 1.8.0-2), libldap-dev (<= 2.5.12+dfsg-2), liblog4cplus-dev (<= 2.0.7-1), libloudmouth1-dev (<= 1.5.4-1), libmgl-dev (<= 8.0.1-2), libmimalloc2.0 (<= 2.0.6+ds-1), libminc-dev (<= 2.4.03-5), libmongoc-dev (<= 1.22.1-1), libmrpt-ros1bridge-dev (<= 1:2.4.9+ds-4+b2), libmysqlclient-dev (<= 8.0.29-1), libnetcdf-dev (<= 1:4.9.0-3), libnetcdf-mpi-dev (<= 1:4.9.0-1), libnetcdf-pnetcdf-dev (<= 1:4.9.0-1), libnfsidmap-dev (<= 1:2.6.1-2), libns3-dev (<= 3.36.1+dfsg-4), libola-dev (<= 0.10.8.nojsmin-2), libopenafs-dev (<= 1.8.8.1-3), libopendkim-dev (<= 2.11.0~beta2-7), libopendmarc-dev (<= 1.4.2-1), libopenms-dev (<= 2.6.0+cleaned1-3+b1), libopenzwave1.6-dev (<= 1.6.1914+ds-1), libpg-query-dev (<= 13-2.1.2-2), librbl-dev (<= 2.11.0~beta2-7), libre-dev (<= 1.1.0-1+b1), libshishi-dev (<= 1.0.2-11), libslurm-dev (<= 21.08.8.2-1), libsocksd0-dev (<= 1.4.2+dfsg-7+b4), libspf2-dev (<= 1.2.10-7.1+b1), libstrophe-dev (<= 0.12.1-2), libtaningia-dev (<= 0.2.2-2+b1), libtrilinos-amesos-dev (<= 13.2.0-3), libtrilinos-amesos2-dev (<= 13.2.0-3), libtrilinos-anasazi-dev (<= 13.2.0-3), libtrilinos-aztecoo-dev (<= 13.2.0-3), libtrilinos-belos-dev (<= 13.2.0-3), libtrilinos-epetra-dev (<= 13.2.0-3), libtrilinos-epetraext-dev (<= 13.2.0-3), libtrilinos-galeri-dev (<= 13.2.0-3), libtrilinos-ifpack-dev (<= 13.2.0-3), libtrilinos-ifpack2-dev (<= 13.2.0-3), libtrilinos-intrepid-dev (<= 13.2.0-3), libtrilinos-intrepid2-dev (<= 13.2.0-3), libtrilinos-isorropia-dev (<= 13.2.0-3), libtrilinos-kokkos-dev (<= 13.2.0-3), libtrilinos-kokkos-kernels-dev (<= 13.2.0-3), libtrilinos-komplex-dev (<= 13.2.0-3), libtrilinos-ml-dev (<= 13.2.0-3), libtrilinos-moertel-dev (<= 13.2.0-3), libtrilinos-muelu-dev (<= 13.2.0-3), libtrilinos-nox-dev (<= 13.2.0-3), libtrilinos-phalanx-dev (<= 13.2.0-3), libtrilinos-pike-dev (<= 13.2.0-3), libtrilinos-piro-dev (<= 13.2.0-3), libtrilinos-pliris-dev (<= 13.2.0-3), libtrilinos-rol-dev (<= 13.2.0-3), libtrilinos-rtop-dev (<= 13.2.0-3), libtrilinos-rythmos-dev (<= 13.2.0-3), libtrilinos-sacado-dev (<= 13.2.0-3), libtrilinos-shylu-dev (<= 13.2.0-3), libtrilinos-stokhos-dev (<= 13.2.0-3), libtrilinos-stratimikos-dev (<= 13.2.0-3), libtrilinos-teko-dev (<= 13.2.0-3), libtrilinos-teuchos-dev (<= 13.2.0-3), libtrilinos-thyra-dev (<= 13.2.0-3), libtrilinos-tpetra-dev (<= 13.2.0-3), libtrilinos-trilinoscouplings-dev (<= 13.2.0-3), libtrilinos-triutils-dev (<= 13.2.0-3), libtrilinos-xpetra-dev (<= 13.2.0-3), libtrilinos-zoltan2-dev (<= 13.2.0-3), libvbr-dev (<= 2.11.0~beta2-7), libvisp-dev (<= 3.5.0-2+b1), libvotca-dev (<= 2022-3), libvtk6-dev (<= 6.3.0+dfsg2-8.1+b1), libvtk7-dev (<= 7.1.1+dfsg2-10.2), open-vm-tools-dev (<= 2:12.0.5-2), pidgin-librvp (<= 0.9.7cvs-3), proftpd-dev (<= 1.3.7d+dfsg-2), slurm-wlm-basic-plugins-dev (<= 21.08.8.2-1)
+Description: GNU C Library: Development Libraries and Header Files
+Description-md5: 1bbdc717d9acdb44db940928d570e749
+Multi-Arch: same
+Homepage: https://www.gnu.org/software/libc/libc.html
+Build-Essential: yes
+Tag: devel::lang:c, devel::library, implemented-in::c, role::devel-lib,
+ suite::gnu
+Section: libdevel
+Priority: optional
+Filename: pool/main/g/glibc/libc6-dev_2.41-12+deb13u4_arm64.deb
+Size: 1624488
+MD5sum: 2dea77e070cd4cdd834ab5b2c43420d9
+SHA256: 71e373cb5e9da975b02fb4af555929cb1977560e2dd8245de4eb8a7b03677a08
+
+Package: libcc1-0
+Source: gcc-14
+Version: 14.2.0-19
+Installed-Size: 208
+Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+Architecture: arm64
+Depends: gcc-14-base (= 14.2.0-19), libc6 (>= 2.17), libgcc-s1 (>= 3.0), libstdc++6 (>= 5.2)
+Description: GCC cc1 plugin for GDB
+Description-md5: d8a62f43eef344a718f9c7152d75d70c
+Multi-Arch: same
+Homepage: http://gcc.gnu.org/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/g/gcc-14/libcc1-0_14.2.0-19_arm64.deb
+Size: 42164
+MD5sum: 4a19fcb29672f0e41ca88df80d9fb9af
+SHA256: f5e390b5fd65432b820afa403a61ab4d6286948fc07ca3aacb4d230a81f5c9a5
+
+Package: libcrypt-dev
+Source: libxcrypt
+Version: 1:4.4.38-1
+Installed-Size: 352
+Maintainer: Marco d'Itri <md@linux.it>
+Architecture: arm64
+Replaces: libc6-dev (<< 2.29-4), libcrypt1-dev, libcrypt2-dev, manpages-dev (<< 5.01-1)
+Provides: libcrypt1-dev
+Depends: libcrypt1 (= 1:4.4.38-1)
+Conflicts: libcrypt1-dev, libcrypt2-dev
+Breaks: libc6-dev (<< 2.29-4), manpages-dev (<< 5.01-1)
+Description: libcrypt development files
+Description-md5: 57b963c0e5a2d004866e4d1cb1b09b78
+Multi-Arch: same
+Tag: devel::library, role::devel-lib
+Section: libdevel
+Priority: optional
+Filename: pool/main/libx/libxcrypt/libcrypt-dev_4.4.38-1_arm64.deb
+Size: 123160
+MD5sum: b8d0f2fd2cd9d7cd84a362766a11f83c
+SHA256: eec6d4658495cdb8ce505cad91e0918edb8086677f280f3851c07ccd70543054
+
+Package: libctf-nobfd0
+Source: binutils
+Version: 2.44-3
+Installed-Size: 342
+Maintainer: Matthias Klose <doko@debian.org>
+Architecture: arm64
+Replaces: libbinutils (<< 2.33.50.20191128-1~)
+Depends: libc6 (>= 2.17), zlib1g (>= 1:1.2.0)
+Breaks: libbinutils (<< 2.33.50.20191128-1~)
+Description: Compact C Type Format library (runtime, no BFD dependency)
+Description-md5: d6c110768780803ec3b63b3cfd3fefa3
+Multi-Arch: same
+Homepage: https://www.gnu.org/software/binutils/
+Section: devel
+Priority: optional
+Filename: pool/main/b/binutils/libctf-nobfd0_2.44-3_arm64.deb
+Size: 152088
+MD5sum: 736a90beca66d9a2f4c79d1faa10d251
+SHA256: 7b1894cbd09bd59507af259ba680a1f5d3b68c6ba9e5d69508ea2d75b3f01be6
+
+Package: libctf0
+Source: binutils
+Version: 2.44-3
+Installed-Size: 276
+Maintainer: Matthias Klose <doko@debian.org>
+Architecture: arm64
+Depends: libbinutils (= 2.44-3), libc6 (>= 2.33), zlib1g (>= 1:1.2.0)
+Description: Compact C Type Format library (runtime, BFD dependency)
+Description-md5: 72ceed17da4170356ec78923ed0461d3
+Multi-Arch: same
+Homepage: https://www.gnu.org/software/binutils/
+Section: devel
+Priority: optional
+Filename: pool/main/b/binutils/libctf0_2.44-3_arm64.deb
+Size: 84232
+MD5sum: 184a5d96561190e3826655151a86f1ec
+SHA256: 12cb7df9eafd965c00c38a8720c5b78e7b0106390f69fe180a3b3589f407d550
+
+Package: libdpkg-perl
+Source: dpkg
+Version: 1.22.22
+Installed-Size: 2091
+Maintainer: Dpkg Developers <debian-dpkg@lists.debian.org>
+Architecture: all
+Depends: perl:any, dpkg (>= 1.18.11)
+Recommends: libfile-fcntllock-perl, liblocale-gettext-perl, bzip2, xz-utils (>= 5.4.0)
+Suggests: debian-keyring, debian-tag2upload-keyring, sq | sqop | rsop | gosop | pgpainless-cli | gpg-sq | gnupg, sqv | sqopv | rsopv | sopv | gosop | pgpainless-cli | gpgv-sq | gpgv, gcc | c-compiler, binutils, patch, sensible-utils, git, bzr
+Breaks: dgit (<< 3.13~), gosop (<< 1.1.0~), libsop-java-java (<< 4.0.7~), pgpainless-cli (<< 1.3.13~), pkg-kde-tools (<< 0.15.28~), rsop (<< 0.4.0~), sq (<< 0.40.0~), sqop (<< 0.27.2~), sqv (<< 1.3.0~)
+Description: Dpkg perl modules
+Description-md5: 5011cce9f04b116d18e831b42d79c4a1
+Multi-Arch: foreign
+Homepage: https://wiki.debian.org/Teams/Dpkg
+Tag: devel::debian, devel::lang:perl, devel::library, devel::packaging,
+ implemented-in::perl, role::devel-lib, role::program, suite::debian,
+ works-with::archive, works-with::software:source
+Section: perl
+Priority: optional
+Filename: pool/main/d/dpkg/libdpkg-perl_1.22.22_all.deb
+Size: 650808
+MD5sum: 7a6bf35f7a320b598af2d9340612c000
+SHA256: b41eaeb4879091023f8c1a058510844a244d3d0bd0f437e0e05d58213e36fd9f
+
+Package: libgcc-14-dev
+Source: gcc-14
+Version: 14.2.0-19
+Installed-Size: 15555
+Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+Architecture: arm64
+Replaces: libtsan2 (<< 12-20211113-2~)
+Depends: gcc-14-base (= 14.2.0-19), libgcc-s1 (>= 14.2.0-19), libgomp1 (>= 14.2.0-19), libitm1 (>= 14.2.0-19), libatomic1 (>= 14.2.0-19), libasan8 (>= 14.2.0-19), liblsan0 (>= 14.2.0-19), libtsan2 (>= 14.2.0-19), libubsan1 (>= 14.2.0-19), libhwasan0 (>= 14.2.0-19)
+Recommends: libc6-dev (>= 2.23-1~)
+Breaks: libtsan2 (<< 12-20211113-2~)
+Description: GCC support library (development files)
+Description-md5: 4ab7cb439b47e1d0796fbaf8447229ac
+Multi-Arch: same
+Homepage: http://gcc.gnu.org/
+Section: libdevel
+Priority: optional
+Filename: pool/main/g/gcc-14/libgcc-14-dev_14.2.0-19_arm64.deb
+Size: 2358568
+MD5sum: 987f4f6107a082bf9f860d485ff4e727
+SHA256: 64b8ebc7182a69aa9525df6eab5e7eb849b947e350d821549f8a8a3e9b19e5ba
+
+Package: libgomp1
+Source: gcc-14
+Version: 14.2.0-19
+Installed-Size: 352
+Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+Architecture: arm64
+Depends: gcc-14-base (= 14.2.0-19), libc6 (>= 2.38)
+Breaks: gcc-4.3 (<< 4.3.6-1), gcc-4.4 (<< 4.4.6-4), gcc-4.5 (<< 4.5.3-2)
+Description: GCC OpenMP (GOMP) support library
+Description-md5: 9651123458dd1bf3c162dfb6a6292ff4
+Multi-Arch: same
+Homepage: http://gcc.gnu.org/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/g/gcc-14/libgomp1_14.2.0-19_arm64.deb
+Size: 123520
+MD5sum: e57a11737d6019268f3b3a1f68eb8f65
+SHA256: 43e84cb7971d8a4d8870cab6204e998ea4f23ee1339bb0ff556dd881bac82d25
+
+Package: libgprofng0
+Source: binutils
+Version: 2.44-3
+Installed-Size: 2703
+Maintainer: Matthias Klose <doko@debian.org>
+Architecture: arm64
+Depends: libbinutils (= 2.44-3), libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 14), zlib1g (>= 1:1.1.4)
+Description: GNU Next Generation profiler (runtime library)
+Description-md5: f46052f9dacaacc2ef39ad7058167163
+Multi-Arch: same
+Homepage: https://www.gnu.org/software/binutils/
+Section: devel
+Priority: optional
+Filename: pool/main/b/binutils/libgprofng0_2.44-3_arm64.deb
+Size: 667648
+MD5sum: a15237471a9223ee5959e584225626aa
+SHA256: 4642014c84f3d070d889725900fbd23165189597d45deddc7bdcf9928de9e32e
+
+Package: libhwasan0
+Source: gcc-14
+Version: 14.2.0-19
+Installed-Size: 4888
+Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+Architecture: arm64
+Depends: gcc-14-base (= 14.2.0-19), libc6 (>= 2.34), libgcc-s1 (>= 3.3)
+Description: AddressSanitizer -- a fast memory error detector
+Description-md5: 3e86044294569fc681ceeaf4424622e4
+Multi-Arch: same
+Homepage: http://gcc.gnu.org/
+Section: libs
+Priority: optional
+Filename: pool/main/g/gcc-14/libhwasan0_14.2.0-19_arm64.deb
+Size: 1442000
+MD5sum: 1c7c7023fcc6117dbb52147fe2937876
+SHA256: 5a758db399fafd354b6488c4f250b7670fb1f61c31b4e4f329d0fbb750a17084
+
+Package: libisl23
+Source: isl
+Version: 0.27-1
+Installed-Size: 2427
+Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+Architecture: arm64
+Replaces: libisl-dbg (<< 0.19)
+Depends: libc6 (>= 2.17), libgmp10 (>= 2:6.3.0+dfsg)
+Breaks: libisl-dbg (<< 0.19)
+Description: manipulating sets and relations of integer points bounded by linear constraints
+Description-md5: b718cf54a9174f62d55d1d78f6212d22
+Multi-Arch: same
+Homepage: https://openhub.net/p/isl
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/i/isl/libisl23_0.27-1_arm64.deb
+Size: 600836
+MD5sum: 931439f41ceff5db22c64c2bcc64fa13
+SHA256: 21c490db3fa5f0a517c55090a199334da6164589772ebd922dff1e569c78515d
+
+Package: libitm1
+Source: gcc-14
+Version: 14.2.0-19
+Installed-Size: 146
+Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+Architecture: arm64
+Depends: gcc-14-base (= 14.2.0-19), libc6 (>= 2.34)
+Description: GNU Transactional Memory Library
+Description-md5: 353dc4001cbe783e9f0a27c29f5dc3b5
+Multi-Arch: same
+Homepage: http://gcc.gnu.org/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/g/gcc-14/libitm1_14.2.0-19_arm64.deb
+Size: 24192
+MD5sum: a7b8d73df48f0c6283b0827846a12354
+SHA256: d6f0255b498af876ab7bf4420672e43cbe58dcd577f0711131cbfbcbee283cdb
+
+Package: libjansson4
+Source: jansson (2.14-2)
+Version: 2.14-2+b3
+Installed-Size: 108
+Maintainer: Alessandro Ghedini <ghedo@debian.org>
+Architecture: arm64
+Depends: libc6 (>= 2.38)
+Description: C library for encoding, decoding and manipulating JSON data
+Description-md5: 6fbadadaacb1a0fbc591227b867abcdf
+Multi-Arch: same
+Homepage: http://www.digip.org/jansson/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/j/jansson/libjansson4_2.14-2+b3_arm64.deb
+Size: 39228
+MD5sum: eba75780228ac41e7d210f0e2636586b
+SHA256: 7938472b1ddfa8b0c8f58d5f44406ae7a77a342dbb502a02f6bf292b4f853ab0
+
+Package: liblsan0
+Source: gcc-14
+Version: 14.2.0-19
+Installed-Size: 3846
+Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+Architecture: arm64
+Depends: gcc-14-base (= 14.2.0-19), libc6 (>= 2.34), libgcc-s1 (>= 3.3)
+Description: LeakSanitizer -- a memory leak detector (runtime)
+Description-md5: fd77936d8cda7d6af8bc33d6f395c678
+Multi-Arch: same
+Homepage: http://gcc.gnu.org/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/g/gcc-14/liblsan0_14.2.0-19_arm64.deb
+Size: 1161132
+MD5sum: c8a268b29fb5b07331ee88ac0fbdf855
+SHA256: 488a54a5fe01a926ae16d73dc7ea9f530f1bf63fae73640f741695eec2541a38
+
+Package: libmpc3
+Source: mpclib3 (1.3.1-1)
+Version: 1.3.1-1+b3
+Installed-Size: 150
+Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+Architecture: arm64
+Depends: libc6 (>= 2.17), libgmp10 (>= 2:6.3.0+dfsg), libmpfr6 (>= 4.0.0)
+Description: multiple precision complex floating-point library
+Description-md5: ce4238ae925ae6ad84bc52508aa5e8ae
+Multi-Arch: same
+Homepage: http://www.multiprecision.org/mpc/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/m/mpclib3/libmpc3_1.3.1-1+b3_arm64.deb
+Size: 50480
+MD5sum: 83af87707c4f015f1aba3d1770af9e98
+SHA256: d4cfe026a624e51641c80ef2af77387185714f62f3b5c87035e62d9ed8d9eec1
+
+Package: libmpfr6
+Source: mpfr4
+Version: 4.2.2-1
+Installed-Size: 1192
+Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+Architecture: arm64
+Depends: libc6 (>= 2.17), libgmp10 (>= 2:6.3.0+dfsg)
+Breaks: libcgal13 (<< 4.11-2+b1), libflint-2.5.2 (<< 2.5.2-17+b2), libgiac0 (<< 1.2.3.57+dfsg1-2+b4), libgmp3 (<< 4.1.4-3), libmpc3 (<< 1.1.0-1~), libnormaliz3 (<< 3.5.1+ds-4), sagemath (<< 8.1-2+b2)
+Description: multiple precision floating-point computation
+Description-md5: 97d2af3ed9ac83dc3fdaf77a6b27a294
+Multi-Arch: same
+Homepage: https://www.mpfr.org/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/m/mpfr4/libmpfr6_4.2.2-1_arm64.deb
+Size: 685000
+MD5sum: 7af721541b1760bb7c3a6b470057357f
+SHA256: 628a4ef58cc6815880f72e9d3953984a379a017e4042bc575f1fcbf3954d79ac
+
+Package: libpkgconf3
+Source: pkgconf
+Version: 1.8.1-4
+Installed-Size: 101
+Maintainer: Andrej Shadura <andrewsh@debian.org>
+Architecture: arm64
+Depends: libc6 (>= 2.38)
+Description: shared library for pkgconf
+Description-md5: af2ea331d798111f42caa7b6c57cf0bb
+Multi-Arch: same
+Homepage: http://pkgconf.org/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/p/pkgconf/libpkgconf3_1.8.1-4_arm64.deb
+Size: 35324
+MD5sum: f2ccacf0fcb92d5f438a5d2ad32dee19
+SHA256: 8a9477ed7af47d7ddefa1fe02bf9f87d6778e8cc59062064f1b076880a7a14a5
+
+Package: libpython3-stdlib
+Source: python3-defaults
+Version: 3.13.5-1
+Installed-Size: 28
+Maintainer: Matthias Klose <doko@debian.org>
+Architecture: arm64
+Depends: libpython3.13-stdlib (>= 3.13.5-1~)
+Description: interactive high-level object-oriented language (default python3 version)
+Description-md5: ef3000f6654c3dc376204f793112b14a
+Multi-Arch: same
+Homepage: https://www.python.org/
+Tag: role::metapackage
+Section: python
+Priority: optional
+Filename: pool/main/p/python3-defaults/libpython3-stdlib_3.13.5-1_arm64.deb
+Size: 10180
+MD5sum: 37bda3e635c0316f2ab6826013f45c41
+SHA256: 0e5b09b3c90f34399a357c32e1be08a3f31b39d3c615464f00354b309f82e732
+
+Package: libpython3.13-minimal
+Source: python3.13
+Version: 3.13.5-2+deb13u5
+Installed-Size: 5468
+Maintainer: Matthias Klose <doko@debian.org>
+Architecture: arm64
+Replaces: libpython3.13-stdlib (<< 3.13.1-3~)
+Depends: libc6 (>= 2.17), libssl3t64 (>= 3.4.0)
+Recommends: libpython3.13-stdlib
+Conflicts: binfmt-support (<< 1.1.2)
+Breaks: libpython3.13-stdlib (<< 3.13.1-3~)
+Description: Minimal subset of the Python language (version 3.13)
+Description-md5: 27c5988c4d00dbac20f8472c2133a9c6
+Multi-Arch: same
+Section: python
+Priority: optional
+Filename: pool/main/p/python3.13/libpython3.13-minimal_3.13.5-2+deb13u5_arm64.deb
+Size: 856328
+MD5sum: a60db4f55e55c751e4d2ddec189e4f56
+SHA256: 3655ef258b19142cf6fe38ef89731d5c630b2cf3309632494a720b28c1cfcd85
+
+Package: libpython3.13-stdlib
+Source: python3.13
+Version: 3.13.5-2+deb13u5
+Installed-Size: 10511
+Maintainer: Matthias Klose <doko@debian.org>
+Architecture: arm64
+Depends: libpython3.13-minimal (= 3.13.5-2+deb13u5), media-types | mime-support, netbase, tzdata, libbz2-1.0, libc6 (>= 2.38), libdb5.3t64, libffi8 (>= 3.4), liblzma5 (>= 5.1.1alpha+20120614), libncursesw6 (>= 6.1), libreadline8t64 (>= 7.0~beta), libsqlite3-0 (>= 3.36.0), libtinfo6 (>= 6), libuuid1 (>= 2.20.1)
+Description: Interactive high-level object-oriented language (standard library, version 3.13)
+Description-md5: b20ac751fde01674620d7f262bf60415
+Multi-Arch: same
+Section: python
+Priority: optional
+Filename: pool/main/p/python3.13/libpython3.13-stdlib_3.13.5-2+deb13u5_arm64.deb
+Size: 1894712
+MD5sum: 620dae3b5b2e73c5e8c789b340d20b5e
+SHA256: d1178d24e4d143cc6c577d9dc0f26dd982efccc2e600d25ce86361f168a22be0
+
+Package: libsframe1
+Source: binutils
+Version: 2.44-3
+Installed-Size: 146
+Maintainer: Matthias Klose <doko@debian.org>
+Architecture: arm64
+Depends: libc6 (>= 2.17)
+Description: Library to handle the SFrame format (runtime library)
+Description-md5: f1d30eda4ea5698212dcbe88096d5ce1
+Multi-Arch: same
+Homepage: https://www.gnu.org/software/binutils/
+Section: devel
+Priority: optional
+Filename: pool/main/b/binutils/libsframe1_2.44-3_arm64.deb
+Size: 77772
+MD5sum: 0dbb2cac39fd6d809b20bea9c1d99eba
+SHA256: d4a90764fa79858347aaa3197bc4489404f005d9cdbea9b2ec75a607ea5ff518
+
+Package: libstdc++-14-dev
+Source: gcc-14
+Version: 14.2.0-19
+Installed-Size: 22043
+Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+Architecture: arm64
+Provides: libstdc++-dev
+Depends: gcc-14-base (= 14.2.0-19), libgcc-14-dev (= 14.2.0-19), libstdc++6 (>= 14.2.0-19), libc6-dev (>= 2.23-1~)
+Suggests: libstdc++-14-doc
+Description: GNU Standard C++ Library v3 (development files)
+Description-md5: a197f2aec835e5fc6f8f76039d8a7c4e
+Multi-Arch: same
+Homepage: http://gcc.gnu.org/
+Section: libdevel
+Priority: optional
+Filename: pool/main/g/gcc-14/libstdc++-14-dev_14.2.0-19_arm64.deb
+Size: 2294728
+MD5sum: 48aa77f7427f3ac9aeadc8a930ae38ef
+SHA256: 8760122d044cd8eb8c69426311d6b5ce7bb8f0f76e9cda1944d153ae878138f8
+
+Package: libtsan2
+Source: gcc-14
+Version: 14.2.0-19
+Installed-Size: 8949
+Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+Architecture: arm64
+Depends: gcc-14-base (= 14.2.0-19), libc6 (>= 2.34), libgcc-s1 (>= 3.3)
+Description: ThreadSanitizer -- a Valgrind-based detector of data races (runtime)
+Description-md5: 750c144e4cc79bcf76c58f43c882ff70
+Multi-Arch: same
+Homepage: http://gcc.gnu.org/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/g/gcc-14/libtsan2_14.2.0-19_arm64.deb
+Size: 2383440
+MD5sum: f70ade74245a6673ed51533a5923bca3
+SHA256: c767c05f3dade13b5780478366029f2ff32e44bea852c6a4d7a1f93f1363d3e3
+
+Package: libubsan1
+Source: gcc-14
+Version: 14.2.0-19
+Installed-Size: 3358
+Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
+Architecture: arm64
+Depends: gcc-14-base (= 14.2.0-19), libc6 (>= 2.34), libgcc-s1 (>= 3.3), libstdc++6 (>= 4.1.1)
+Description: UBSan -- undefined behaviour sanitizer (runtime)
+Description-md5: 0d50b6d1808d18442db720f04627b846
+Multi-Arch: same
+Homepage: http://gcc.gnu.org/
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/g/gcc-14/libubsan1_14.2.0-19_arm64.deb
+Size: 1038924
+MD5sum: 8f7ac2ed13093efd13c0a788dfa1b481
+SHA256: b5539003465ea1e60f66b9e3a1019da182e826c82d480944f3656b12351c74c8
+
+Package: linux-libc-dev
+Source: linux
+Version: 6.12.107-1
+Installed-Size: 10975
+Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
+Architecture: all
+Description: Linux support headers for userspace development
+Description-md5: b95630af34c5b0ac63c5a6f7cf44ced6
+Multi-Arch: foreign
+Homepage: https://www.kernel.org/
+Tag: devel::lang:c, devel::library, implemented-in::c, role::devel-lib
+Section: devel
+Priority: optional
+Filename: pool/main/l/linux/linux-libc-dev_6.12.107-1_all.deb
+Size: 2919204
+MD5sum: 0083d1655c47f6781366f430d166336d
+SHA256: dc68dd53c7356598d005866da0d19d7bd33af2a62971aced624cdf04492902b4
+
+Package: media-types
+Version: 13.0.0
+Installed-Size: 98
+Maintainer: Mime-Support Packagers <team+debian-mimesupport-packagers@tracker.debian.org>
+Architecture: all
+Replaces: mime-support (<< 3.65)
+Breaks: mime-support (<< 3.65)
+Description: List of standard media types and their usual file extension
+Description-md5: 1f316b51a44bfe33091e9f103c610fa4
+Multi-Arch: foreign
+Section: net
+Priority: standard
+Filename: pool/main/m/media-types/media-types_13.0.0_all.deb
+Size: 29336
+MD5sum: 3d78beccf2775d0b95c2fbd174ab20d8
+SHA256: 0788e4b0b72db1bcf74a19cb24c3511e7770ad0b341f0f30e361701c3072f53e
+
+Package: patch
+Version: 2.8-2
+Installed-Size: 270
+Maintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>
+Architecture: arm64
+Depends: libc6 (>= 2.34)
+Suggests: ed, diffutils-doc
+Description: Apply a diff file to an original
+Description-md5: d56076980d5ce0f54f9dd685e6ca0ce7
+Multi-Arch: foreign
+Homepage: https://savannah.gnu.org/projects/patch/
+Build-Essential: yes
+Tag: devel::rcs, implemented-in::c, interface::commandline, role::program,
+ scope::utility, suite::gnu, use::editing, use::synchronizing,
+ works-with-format::TODO, works-with-format::diff,
+ works-with-format::plaintext, works-with::file,
+ works-with::software:source, works-with::text
+Section: vcs
+Priority: optional
+Filename: pool/main/p/patch/patch_2.8-2_arm64.deb
+Size: 128220
+MD5sum: e4cf3213612754b6fd2aa1ab2ddd8883
+SHA256: 182ad723623dcd02dfe5054f3515a26d8bf4a9cce717f03e3e514c02cb9e59e8
+
+Package: pkg-config
+Source: pkgconf
+Version: 1.8.1-4
+Installed-Size: 29
+Maintainer: Andrej Shadura <andrewsh@debian.org>
+Architecture: arm64
+Depends: pkgconf (>= 1.8.1-4)
+Description: manage compile and link flags for libraries (transitional package)
+Description-md5: df0bd7e16369ac7330df23f92a214b3a
+Multi-Arch: same
+Homepage: http://pkgconf.org/
+Tag: admin::configuring, devel::buildtools, interface::commandline,
+ role::program, scope::utility
+Section: devel
+Priority: optional
+Filename: pool/main/p/pkgconf/pkg-config_1.8.1-4_arm64.deb
+Size: 13968
+MD5sum: 97f02f90615af74304526935286a0160
+SHA256: fef9662964fa4ff2ebbeefe076adffad79374f744274085c8ce931d5feb462a1
+
+Package: pkgconf-bin
+Source: pkgconf
+Version: 1.8.1-4
+Installed-Size: 106
+Maintainer: Andrej Shadura <andrewsh@debian.org>
+Architecture: arm64
+Replaces: pkg-config (<< 1.8), pkgconf (<< 1.8.0-2~)
+Depends: libc6 (>= 2.34), libpkgconf3 (>= 1.8.0)
+Breaks: pkgconf (<< 1.8.0-2~)
+Description: manage compile and link flags for libraries (binaries)
+Description-md5: b74f6385546be5efe9d9826fa19e8d04
+Multi-Arch: foreign
+Homepage: http://pkgconf.org/
+Section: devel
+Priority: optional
+Filename: pool/main/p/pkgconf/pkgconf-bin_1.8.1-4_arm64.deb
+Size: 29636
+MD5sum: 6912343b63bf38801caab0be7e01550d
+SHA256: bce0638102650b61224901da320c2f867a91cfc133532a5fb526d2ce05465fe6
+
+Package: pkgconf
+Version: 1.8.1-4
+Installed-Size: 65
+Maintainer: Andrej Shadura <andrewsh@debian.org>
+Architecture: arm64
+Replaces: pkg-config (<< 1.8)
+Provides: pkg-config (= 1.8.1-4)
+Depends: pkgconf-bin (>= 1.8.1-4)
+Breaks: pkg-config (<< 1.8)
+Description: manage compile and link flags for libraries
+Description-md5: 8cd47ef691944eb5a1949f6c5239e1e8
+Multi-Arch: same
+Homepage: http://pkgconf.org/
+Section: devel
+Priority: optional
+Filename: pool/main/p/pkgconf/pkgconf_1.8.1-4_arm64.deb
+Size: 26148
+MD5sum: d448cda6841ad78b73ebdfba9894a08c
+SHA256: aaf89947e9a5a6d980d14f43dfde8d0ad4e869b5cd33567321ca8baeb7ee7740
+
+Package: python3-minimal
+Source: python3-defaults
+Version: 3.13.5-1
+Installed-Size: 112
+Maintainer: Matthias Klose <doko@debian.org>
+Architecture: arm64
+Depends: dpkg (>= 1.13.20)
+Pre-Depends: python3.13-minimal (>= 3.13.5-1~)
+Description: minimal subset of the Python language (default python3 version)
+Description-md5: 4d8f3e7631367b29d782a89023d03be4
+Multi-Arch: allowed
+Homepage: https://www.python.org/
+Cnf-Visible-Pkgname: python3
+Tag: devel::interpreter, devel::lang:python, devel::library,
+ implemented-in::c, implemented-in::python, role::devel-lib,
+ role::program, role::shared-lib
+Section: python
+Priority: optional
+Filename: pool/main/p/python3-defaults/python3-minimal_3.13.5-1_arm64.deb
+Size: 27244
+MD5sum: 5194772fa15e63a02ab686eb293e17ca
+SHA256: b1dff61d3e68c83c747b03399356ba707d491bcaf6e495b575d46be3143cdec8
+
+Package: python3-pip-whl
+Source: python-pip
+Version: 25.1.1+dfsg-1
+Installed-Size: 1531
+Maintainer: Debian Python Team <team+python@tracker.debian.org>
+Architecture: all
+Replaces: python-pip-whl (<< 21.3.1+dfsg-2~)
+Depends: ca-certificates
+Breaks: python-pip-whl (<< 21.3.1+dfsg-2~)
+Description: Python package installer (pip wheel)
+Description-md5: ab97ef931cbcd89f89c3ef1661772645
+Multi-Arch: foreign
+Homepage: https://pip.pypa.io/en/stable/
+Section: python
+Priority: optional
+Filename: pool/main/p/python-pip/python3-pip-whl_25.1.1+dfsg-1_all.deb
+Size: 1507328
+MD5sum: d83373bc7f86434172e785b4037bff8c
+SHA256: e65351935aa4af2b10ae2abb5744f5059e9abad51aea6cd0cb825702010763f7
+
+Package: python3-setuptools-whl
+Source: setuptools
+Version: 78.1.1-0.1
+Installed-Size: 1324
+Maintainer: Matthias Klose <doko@debian.org>
+Architecture: all
+Replaces: python-pip-whl (<< 21.3.1+dfsg-2~)
+Breaks: python-pip-whl (<< 21.3.1+dfsg-2~)
+Description: Python Distutils Enhancements (wheel package)
+Description-md5: 398006ad36d8a53e427dd26e4307b523
+Homepage: https://pypi.python.org/pypi/setuptools
+Section: python
+Priority: optional
+Filename: pool/main/s/setuptools/python3-setuptools-whl_78.1.1-0.1_all.deb
+Size: 1268108
+MD5sum: e934bc86bda1f654ec0ea5424888cbf5
+SHA256: 0caf134e73ab90ffeaa5ce2529d73ea7d48078b2a9251ed9d1b7b514a61e9483
+
+Package: python3-venv
+Source: python3-defaults
+Version: 3.13.5-1
+Installed-Size: 6
+Maintainer: Matthias Klose <doko@debian.org>
+Architecture: arm64
+Depends: python3.13-venv (>= 3.13.5-1~), python3 (= 3.13.5-1)
+Description: venv module for python3 (default python3 version)
+Description-md5: 5463618244dd95374cfb73cbfdeba67b
+Multi-Arch: allowed
+Homepage: https://www.python.org/
+Section: python
+Priority: optional
+Filename: pool/main/p/python3-defaults/python3-venv_3.13.5-1_arm64.deb
+Size: 1180
+MD5sum: e770df9d79c378a41aebdb344cbeb500
+SHA256: 08d23753825316cbffb69011c9cda39a6cc4adc4d51ea808c8d68d9981573dda
+
+Package: python3.13-minimal
+Source: python3.13
+Version: 3.13.5-2+deb13u5
+Installed-Size: 6613
+Maintainer: Matthias Klose <doko@debian.org>
+Architecture: arm64
+Depends: libpython3.13-minimal (= 3.13.5-2+deb13u5), libexpat1 (>= 2.6.0), zlib1g (>= 1:1.2.0)
+Pre-Depends: libc6 (>= 2.38)
+Recommends: python3.13
+Suggests: binfmt-support
+Conflicts: binfmt-support (<< 1.1.2)
+Description: Minimal subset of the Python language (version 3.13)
+Description-md5: 685ad02ad5817a3f5556dd073b0ac237
+Multi-Arch: allowed
+Cnf-Visible-Pkgname: python3.13
+Section: python
+Priority: optional
+Filename: pool/main/p/python3.13/python3.13-minimal_3.13.5-2+deb13u5_arm64.deb
+Size: 2008016
+MD5sum: a824432e84f3048184e80b28af6894a9
+SHA256: 95237a3ad99bf9366308e16f7c79449c9371c4cff9c883772fb7c254652467eb
+
+Package: python3.13-venv
+Source: python3.13
+Version: 3.13.5-2+deb13u5
+Installed-Size: 27
+Maintainer: Matthias Klose <doko@debian.org>
+Architecture: arm64
+Depends: python3.13 (= 3.13.5-2+deb13u5), python3-pip-whl (>= 22.2), python3-setuptools-whl (>= 70.1)
+Breaks: python3-pip (<< 1.5.6-4)
+Description: Interactive high-level object-oriented language (pyvenv binary, version 3.13)
+Description-md5: 71130902349a1e7cb713d10c9a5b6c77
+Multi-Arch: allowed
+Section: python
+Priority: optional
+Filename: pool/main/p/python3.13/python3.13-venv_3.13.5-2+deb13u5_arm64.deb
+Size: 5476
+MD5sum: 5f15f4d48d7ec12cd3f63e4117f4a9e2
+SHA256: bc37518ea1eb198d635be16ba234239263b66daf823f3a5cb02316805b88beba
+
+Package: python3.13
+Version: 3.13.5-2+deb13u5
+Installed-Size: 830
+Maintainer: Matthias Klose <doko@debian.org>
+Architecture: arm64
+Depends: python3.13-minimal (= 3.13.5-2+deb13u5), libpython3.13-stdlib (= 3.13.5-2+deb13u5), media-types | mime-support, tzdata
+Recommends: ca-certificates
+Suggests: python3.13-venv, python3.13-doc, binutils
+Breaks: python3-all (<< 3.6.5~rc1-1), python3-dev (<< 3.6.5~rc1-1), python3-venv (<< 3.6.5-2)
+Description: Interactive high-level object-oriented language (version 3.13)
+Description-md5: 0c72d00e5340087b9f805f3bd4ae9c7f
+Multi-Arch: allowed
+Section: python
+Priority: optional
+Filename: pool/main/p/python3.13/python3.13_3.13.5-2+deb13u5_arm64.deb
+Size: 757492
+MD5sum: dbbe4600f7ef8c19a9efc2a7805b9d20
+SHA256: 3d027394c6afd08a2663c3da588824aa9ee0c54e3c2b4382bb9f644584bc99a1
+
+Package: python3
+Source: python3-defaults
+Version: 3.13.5-1
+Installed-Size: 83
+Maintainer: Matthias Klose <doko@debian.org>
+Architecture: arm64
+Replaces: python3-minimal (<< 3.1.2-2)
+Provides: python3-profiler, python3-supported-max (= 3.13), python3-supported-min (= 3.13)
+Depends: python3.13 (>= 3.13.5-1~), libpython3-stdlib (= 3.13.5-1)
+Pre-Depends: python3-minimal (= 3.13.5-1)
+Suggests: python3-doc (>= 3.13.5-1), python3-tk (>= 3.13.5-1~), python3-venv (>= 3.13.5-1)
+Conflicts: python3-distutils
+Description: interactive high-level object-oriented language (default python3 version)
+Description-md5: 502b4ee6378cd2f757ac37ef533462d6
+Multi-Arch: allowed
+Homepage: https://www.python.org/
+Tag: devel::interpreter, devel::lang:python, devel::library,
+ implemented-in::c, implemented-in::python, role::devel-lib,
+ role::program, role::shared-lib
+Section: python
+Priority: optional
+Filename: pool/main/p/python3-defaults/python3_3.13.5-1_arm64.deb
+Size: 28244
+MD5sum: e0dc793adc765e706ee1f5eb029c7197
+SHA256: 8d5be256bf3bb4f07afce1aa86f0595c6939e1a6c2ea939bdcb7b36351cbe021
+
+Package: rpcsvc-proto
+Source: rpcsvc-proto (1.4.3-1)
+Version: 1.4.3-1+b1
+Installed-Size: 283
+Maintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>
+Architecture: arm64
+Replaces: libc-dev-bin (<< 2.31-14), libc6-dev (<< 2.31-14)
+Depends: libc6 (>= 2.38)
+Breaks: libc-dev-bin (<< 2.31-14), libc6-dev (<< 2.31-14)
+Description: RPC protocol compiler and definitions
+Description-md5: 261aa7dfbb9510cb95d956b3096e2485
+Multi-Arch: foreign
+Homepage: https://github.com/thkukuk/rpcsvc-proto
+Tag: role::shared-lib
+Section: libs
+Priority: optional
+Filename: pool/main/r/rpcsvc-proto/rpcsvc-proto_1.4.3-1+b1_arm64.deb
+Size: 60468
+MD5sum: ba5aba8ca6f62471d31fb924ca310ca0
+SHA256: 6ae3c216e6c7d8e042ad3f122b8aa89aff56b2b5174b1c5780a7841b3becd61c
+

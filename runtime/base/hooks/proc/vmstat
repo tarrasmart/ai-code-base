@@ -1,0 +1,14 @@
+nr_free_pages 100000
+nr_inactive_anon 0
+nr_active_anon 0
+nr_inactive_file 0
+nr_active_file 0
+nr_unevictable 0
+nr_dirty 0
+nr_writeback 0
+pgpgin 0
+pgpgout 0
+pswpin 0
+pswpout 0
+pgfault 0
+pgmajfault 0
