@@ -1,7 +1,7 @@
 #!/bin/sh
 # Usage: repro-check.sh <arm64|amd64> <output folder>
 # Builds the base twice into <output>/run1 and <output>/run2 and compares the archives and manifests byte for byte
-# (ROADMAP check 12). Exit 0 only when both are identical. Only <output>/run1/<arch> and <output>/run2/<arch> are
+# for reproducibility. Exit 0 only when both are identical. Only <output>/run1/<arch> and <output>/run2/<arch> are
 # replaced, so the other arch's builds in the same folder stay (the base workflow lost run1/arm64 when the amd64
 # check removed the whole run1 folder, and check.sh arm64 failed).
 set -eu

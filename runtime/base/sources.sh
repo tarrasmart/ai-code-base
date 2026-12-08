@@ -5,6 +5,8 @@
 # app builds (the runtime/exec submodule) and the talloc release tarball (both from gradle/libs.versions.toml); and
 # these build scripts. Writes <output>/base-<version>-sources.tar (reproducible: sorted, fixed owners and mtime).
 # Needs Docker, git, curl and network access.
+# SCRIPTS_REPO=<git checkout> takes the build scripts from that checkout instead (the public ai-code-base clone for a
+# bundle that is published: the same code, comments as published); build-scripts.commit then names its origin URL.
 set -eu
 out=${1:?output folder}
 shift
@@ -41,8 +43,13 @@ git -C "$work/proot" fetch -q --depth 1 https://github.com/termux/proot "$proot_
 git -C "$work/proot" archive --format=tar --prefix="proot-$proot/" "$proot_commit" |
   gzip -n -9 > "$work/extra/proot-$proot-$(printf '%s' "$proot_commit" | cut -c 1-12).tar.gz"
 
-git -C "$repo" archive --format=tar HEAD runtime/base | gzip -n -9 > "$work/extra/build-scripts.tar.gz"
-printf '%s\n' "$(git -C "$repo" rev-parse HEAD)" > "$work/extra/build-scripts.commit"
+scripts=${SCRIPTS_REPO:-$repo}
+git -C "$scripts" archive --format=tar HEAD runtime/base | gzip -n -9 > "$work/extra/build-scripts.tar.gz"
+if [ -n "${SCRIPTS_REPO:-}" ]; then
+  printf '%s %s\n' "$(git -C "$scripts" remote get-url origin)" "$(git -C "$scripts" rev-parse HEAD)"
+else
+  git -C "$scripts" rev-parse HEAD
+fi > "$work/extra/build-scripts.commit"
 
 docker build -q -t tarra-base-builder:"$SNAPSHOT" \
   --build-arg BUILDER_IMAGE="$BUILDER_IMAGE" --build-arg SNAPSHOT="$SNAPSHOT" "$here/builder" > /dev/null

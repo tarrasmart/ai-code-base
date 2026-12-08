@@ -46,8 +46,8 @@ debian/         Debian source packages (.dsc and the files it names) of every pa
                 SOURCES.tsv lists them. Unpack one with: dpkg-source -x <name>_<version>.dsc
 proot/          PRoot (GPL-2.0), Termux fork, at the commit the app's libproot.so is built from.
 talloc/         talloc (LGPL-3.0-or-later) release tarball, unmodified, used by proot.
-build-scripts/  runtime/base of the app repository at the commit in build-scripts.commit: the scripts that build
-                the base from these packages.
+build-scripts/  runtime/base at the commit in build-scripts.commit (with the repository URL when it names one): the
+                scripts that build the base from these packages.
 SHA256SUMS      SHA-256 of every file in this bundle.
 
 Offer and every shipped base version: https://code.tarrasmart.com/source
